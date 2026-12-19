@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="721" height="344" viewBox="0 0 721 344" role="img" aria-label="Terminal output of baton status and baton check">
+<rect width="721" height="344" rx="18" fill="#1d1d1f"/>
+<g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14">
+<text x="32" y="46" fill="#9FD6F0">$ baton status</text>
+<text x="32" y="68" fill="#f5f5f7">5-hour window: 97% used, resets 12-19 16:57 UTC</text>
+<text x="32" y="90" fill="#f5f5f7">week: 62% used, 22% of the week gone, resets 12-25 00:07 UTC</text>
+<text x="32" y="112" fill="#f5f5f7">pace: too fast: urgent jobs only (URGENT=1 in task.env), effort high at most</text>
+<text x="32" y="134" fill="#a1a1a6">running: 0 of 2 slots</text>
+<text x="32" y="156" fill="#a1a1a6">queue:</text>
+<text x="32" y="178" fill="#a1a1a6" xml:space="preserve">  pending  ~/work/lit-search</text>
+<text x="32" y="222" fill="#9FD6F0">$ baton check supplier-quote</text>
+<text x="32" y="244" fill="#f5f5f7">not ready:</text>
+<text x="32" y="266" fill="#f5f5f7" xml:space="preserve">  prompt.md contains a blocked word (entry 1 in blocklist.txt)</text>
+<text x="32" y="288" fill="#f5f5f7" xml:space="preserve">  prompt.md contains something that looks like a key or token</text>
+<text x="32" y="310" fill="#f5f5f7" xml:space="preserve">  data, model or key file: site_visit.mp4</text>
+</g>
+</svg>

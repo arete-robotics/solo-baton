@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solo-baton"
+version = "0.1.0"
+description = "Claude Code conducts, the Codex CLI does whole jobs, you accept the result. Paced to your subscription limits."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Zhao Liu"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+baton = "solo_baton.baton:main"
+
+[project.urls]
+Homepage = "https://github.com/arete-robotics/solo-baton"
+
+[tool.setuptools]
+packages = ["solo_baton"]
+
+[tool.setuptools.package-data]
+solo_baton = ["templates/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

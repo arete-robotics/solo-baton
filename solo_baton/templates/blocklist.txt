@@ -1,0 +1,5 @@
+# Words that must never leave this machine: one per line, matched without case.
+# Put here the names of your customers and suppliers, their products and people,
+# project code names, and anything under a confidentiality agreement.
+# A task folder whose files contain any of these is not sent.
+# Lines starting with # are comments.

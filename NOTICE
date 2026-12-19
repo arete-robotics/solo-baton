@@ -1,0 +1,6 @@
+solo-baton
+Copyright 2026 Zhao Liu / Arete Robotics
+
+solo-baton calls the Codex CLI that the user installs and signs in to separately; it does not include it.
+Claude and Claude Code are trademarks of Anthropic. ChatGPT and Codex are trademarks of OpenAI. Gemini is a
+trademark of Google. This project is not affiliated with or endorsed by any of them.
