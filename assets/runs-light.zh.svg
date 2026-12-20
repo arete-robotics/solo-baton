@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="851" height="212" viewBox="0 0 851 212" role="img" aria-label="三天 59 次 Codex 运行：前 40 次有 38 次撞上额度上限，最后一次撞上限之后的 9 次全部完成">
+<title>三天 59 次 Codex 运行：前 40 次有 38 次撞上额度上限，最后一次撞上限之后的 9 次全部完成</title>
+<circle cx="10.5" cy="18" r="4.5" fill="#1F5C88"/>
+<text x="22.5" y="23.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#1d1d1f" text-anchor="start">完成</text>
+<circle cx="76.5" cy="18" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<text x="88.5" y="23.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#1d1d1f" text-anchor="start">撞上额度上限</text>
+<text x="6.0" y="78.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#1d1d1f" text-anchor="start">12 月 13 日早上：31 分钟里跑了 40 次，38 次撞上额度上限</text>
+<path d="M6.0 98 V90 H522.0 V98" fill="none" stroke="#c7c7cc" stroke-width="1.5"/>
+<text x="845.0" y="58.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#1d1d1f" text-anchor="end">最后一次撞上限之后</text>
+<text x="845.0" y="78.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#1d1d1f" text-anchor="end">9 次全部完成</text>
+<path d="M678.0 98 V90 H845.0 V98" fill="none" stroke="#c7c7cc" stroke-width="1.5"/>
+<path d="M529.5 104 V154" stroke="#c7c7cc" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="537.5" y="170.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="start">加上并发上限和共享等待</text>
+<circle cx="10.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="23.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="36.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="49.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="62.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="75.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="88.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="101.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="114.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="127.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="140.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="153.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="166.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="179.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="192.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="205.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="218.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="231.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="244.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="257.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="270.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="283.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="296.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="309.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="322.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="335.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="348.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="361.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="374.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="387.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="400.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="413.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="426.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="439.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="452.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="465.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="478.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="491.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="504.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="517.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="541.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="554.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="567.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="580.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="593.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="606.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="619.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="643.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="656.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="669.5" cy="118" r="3.75" fill="none" stroke="#8E8E93" stroke-width="1.5"/>
+<circle cx="682.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="722.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="735.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="748.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="761.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="774.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="814.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="827.5" cy="118" r="4.5" fill="#1F5C88"/>
+<circle cx="840.5" cy="118" r="4.5" fill="#1F5C88"/>
+<text x="6.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="start">12-13</text>
+<text x="718.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="start">12-14</text>
+<text x="810.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="start">12-15</text>
+<text x="6.0" y="200.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="start">每个点是一次 Codex 运行，按时间排。数据来自作者的账本，2026 年 12 月 13 日到 15 日。</text>
+</svg>

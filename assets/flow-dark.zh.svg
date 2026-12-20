@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="308" viewBox="0 0 1004 308" role="img" aria-label="solo-baton 怎样把一件活从 Claude 交给 Codex 命令行再交回来">
+<title>solo-baton 怎样把一件活从 Claude 交给 Codex 命令行再交回来</title>
+<rect x="0" y="8" width="224" height="176" rx="18" fill="#161b22"/>
+<text x="20.0" y="52.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Claude 定计划</text>
+<text x="20.0" y="84.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">把整件活写进</text>
+<text x="20.0" y="106.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">一个任务文件夹</text>
+<rect x="18" y="134" width="157" height="28" rx="8" fill="#0d1117"/>
+<text x="28.0" y="153.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">prompt.md  task.env</text>
+<path d="M233 96.0 H251" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round"/>
+<path d="M245 90.0 L251 96.0 L245 102.0" fill="none" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="260" y="8" width="224" height="176" rx="18" fill="#161b22"/>
+<text x="280.0" y="52.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">baton 检查</text>
+<text x="280.0" y="84.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">拦下禁用词、密钥、</text>
+<text x="280.0" y="106.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">数据文件和链接</text>
+<rect x="278" y="134" width="100" height="28" rx="8" fill="#0d1117"/>
+<text x="288.0" y="153.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">baton check</text>
+<path d="M493 96.0 H511" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round"/>
+<path d="M505 90.0 L511 96.0 L505 102.0" fill="none" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="8" width="224" height="176" rx="18" fill="#161b22"/>
+<text x="540.0" y="52.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Codex 干活</text>
+<text x="540.0" y="84.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">用你的 ChatGPT 订阅，</text>
+<text x="540.0" y="106.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">按额度配速</text>
+<rect x="538" y="134" width="165" height="28" rx="8" fill="#0d1117"/>
+<text x="548.0" y="153.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">answer.md  done.json</text>
+<path d="M753 96.0 H771" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round"/>
+<path d="M765 90.0 L771 96.0 L765 102.0" fill="none" stroke="#9FD6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="780" y="8" width="224" height="176" rx="18" fill="#161b22"/>
+<text x="800.0" y="52.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Claude 验收</text>
+<text x="800.0" y="84.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">拿原始出处</text>
+<text x="800.0" y="106.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">逐条核对结论</text>
+<rect x="798" y="134" width="92" height="28" rx="8" fill="#0d1117"/>
+<text x="808.0" y="153.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">verdict.md</text>
+<rect x="1" y="208" width="742" height="56" rx="18" fill="none" stroke="#3d444d" stroke-width="1.5"/>
+<text x="20.0" y="242.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#a1a1a6" text-anchor="start">同一个 BATON_HOME 的会话共用：最多同时两件，撞上限后一起等，记同一本账</text>
+<path d="M892.0 184 V208" stroke="#3d444d" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="781" y="208" width="222" height="96" rx="18" fill="none" stroke="#3d444d" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="800.0" y="240.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="start">Gemini 终审</text>
+<text x="800.0" y="264.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#a1a1a6" text-anchor="start">手动，只给重要成品</text>
+<text x="800.0" y="288.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#a1a1a6" text-anchor="start">gemini_review.md</text>
+</svg>

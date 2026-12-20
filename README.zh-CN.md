@@ -1,12 +1,25 @@
-# solo-baton
+<h1 align="center">solo-baton</h1>
 
-**一人公司的指挥棒，一个 Claude Code skill**。Claude 定计划、写 prompt，把整件活派给用 ChatGPT 订阅登录的 Codex 命令行；重要成品再交给 Gemini 终审，这一步手动做。派活按订阅自己的额度配速，发出前在本机过滤。结果要 Claude 核对过、写了验收结论才算数。
+<p align="center">
+一人公司的指挥棒，一个 Claude Code skill。<br>
+Claude 定计划、做验收，Codex 命令行用你的 ChatGPT 订阅干整件活。
+</p>
+
+<p align="center">
+<a href="LICENSE"><img alt="许可：Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-1F5C88"></a>
+<a href="CHANGELOG.md"><img alt="版本 0.1.0" src="https://img.shields.io/badge/version-0.1.0-1F5C88"></a>
+<br>
+<a href="README.md">English</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.zh.svg">
+  <img alt="一件活怎么走：Claude 定计划，写进任务文件夹；baton check 拦下禁用词、密钥、数据文件和链接；Codex 命令行用 ChatGPT 订阅干活，按额度配速；Claude 拿原始出处核对结论，写 verdict.md。重要成品再手动交 Gemini 终审。所有会话共用最多同时两件的上限、撞上限后的等待和同一本账。" src="assets/flow-light.zh.svg">
+</picture>
+
+Claude 定计划、写 prompt，把整件活派给用 ChatGPT 订阅登录的 Codex 命令行；重要成品再交给 Gemini 终审，这一步手动做。派活按订阅自己的额度配速，发出前在本机过滤。结果要 Claude 核对过、写了验收结论才算数。
 
 适合同时订了 Claude 和 ChatGPT、一个人做一家公司的研究、申请书、代码和业务的人。
-
-[English](README.md)
-
-![终端输出：baton status 显示 5 小时窗口和本周用量以及配速；baton check 拒绝一个有禁用词、密钥和视频文件的文件夹](assets/status.svg)
 
 ## 安装
 需要 macOS 或 Linux 上的 Python 3.9 以上、Claude Code，以及用 ChatGPT 账号登录的 Codex 命令行。不用装别的包。
@@ -38,6 +51,10 @@ baton run ~/work/lit-search      # 等空槽、等额度
 # 拿原始出处核对 answer.md，再填 ~/work/lit-search/verdict.md
 baton accept ~/work/lit-search   # 没跑成功、verdict.md 没填，就不放行
 ```
+
+`baton status` 和 `baton check` 的输出：
+
+![终端输出：baton status 显示 5 小时窗口和本周用量以及配速；baton check 拒绝一个有禁用词、密钥和视频文件的文件夹](assets/status.svg)
 
 一家公司有几个会话或几个账号同时干活时，共用一块任务板：
 ```bash
@@ -77,6 +94,11 @@ Gemini 是手动的一步：Claude 在 `prompt.md` 旁边写 `gemini_prompt.md`�
 
 ## 一个人的实测
 作者账本，2026 年 12 月 13 日到 15 日：一个人，Codex 走 ChatGPT 订阅，三天。去掉了一次 6 秒的工具自测。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/runs-dark.zh.svg">
+  <img alt="59 次 Codex 运行按时间排成一行的点图。12 月 13 日早上 31 分钟里跑了 40 次，38 次撞上额度上限；加上并发上限和共享等待之后，当天又撞了 2 次、晚上 1 次；最后一次撞上限之后，9 次全部完成。" src="assets/runs-light.zh.svg">
+</picture>
 
 - 24 件活跑了 59 次，完成 18 件。
 - 第一天早上几个会话同时派活：31 分钟里跑了 40 次，38 次撞上额度上限。并发上限和共享等待是那天早上之后加的。

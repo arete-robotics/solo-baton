@@ -1,12 +1,25 @@
-# solo-baton
+<h1 align="center">solo-baton</h1>
 
-**A conductor's baton for a one-person company, as a Claude Code skill.** Claude plans the work, writes the prompt and hands whole jobs to the Codex CLI, signed in with your ChatGPT subscription. Important work gets a final review from Gemini, by hand. Jobs are paced to the subscription's own limits and filtered before they leave your machine. A result counts only after Claude has checked it and written a verdict.
+<p align="center">
+A conductor's baton for a one-person company, as a Claude Code skill.<br>
+Claude plans and accepts. The Codex CLI does whole jobs on your ChatGPT subscription.
+</p>
+
+<p align="center">
+<a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-1F5C88"></a>
+<a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-1F5C88"></a>
+<br>
+<a href="README.zh-CN.md">中文说明</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img alt="How a job moves: Claude plans and writes a task folder; baton check refuses blocked words, keys, data files and links; the Codex CLI does the job on your ChatGPT plan, paced to its limits; Claude checks the claims against the sources and writes verdict.md. Gemini reviews important work by hand. Sessions on one BATON_HOME share a cap of two jobs, one wait after a limit hit and one ledger." src="assets/flow-light.svg">
+</picture>
+
+Claude plans the work, writes the prompt and hands whole jobs to the Codex CLI, signed in with your ChatGPT subscription. Important work gets a final review from Gemini, by hand. Jobs are paced to the subscription's own limits and filtered before they leave your machine. A result counts only after Claude has checked it and written a verdict.
 
 It is for people who pay for both Claude and ChatGPT and do the research, grant writing, code and business of a company on their own.
-
-[中文说明](README.zh-CN.md)
-
-![Terminal output: baton status shows the 5-hour and weekly use and the pace; baton check refuses a folder with a blocked word, a key and a video file](assets/status.svg)
 
 ## Install
 Needs Python 3.9 or newer on macOS or Linux, Claude Code, and the Codex CLI signed in with your ChatGPT account. No other packages.
@@ -38,6 +51,10 @@ baton run ~/work/lit-search      # waits for a free slot and for quota
 # check answer.md against the sources, then fill in ~/work/lit-search/verdict.md
 baton accept ~/work/lit-search   # refuses until the run succeeded and verdict.md is filled in
 ```
+
+What `baton status` and `baton check` print:
+
+![Terminal output: baton status shows the 5-hour and weekly use and the pace; baton check refuses a folder with a blocked word, a key and a video file](assets/status.svg)
 
 Several sessions or accounts working for one company share a task board:
 ```bash
@@ -77,6 +94,11 @@ Gemini is a manual step: Claude writes `gemini_prompt.md` next to `prompt.md`, `
 
 ## One person's numbers
 From the author's ledger, 13 to 15 December 2026: one person, Codex on a ChatGPT subscription, three days. One six-second self-test of the tool is left out.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/runs-dark.svg">
+  <img alt="Dot chart of 59 Codex runs in order. On the first morning of 13 December, 40 runs in 31 minutes, 38 of them stopped by the usage limit. After the job cap and shared wait were added, 2 more runs hit the limit that day and 1 that evening; after the last limit hit, all 9 runs finished." src="assets/runs-light.svg">
+</picture>
 
 - 59 runs of 24 jobs; 18 jobs finished.
 - On the first morning several sessions sent jobs at once: 40 runs in 31 minutes, 38 of them stopped by the usage limit. The cap and the shared wait were added after that morning.
